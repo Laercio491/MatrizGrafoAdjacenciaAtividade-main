@@ -1,0 +1,28 @@
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.AssemblyInfoInputs.cache
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.AssemblyInfo.cs
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.csproj.CoreCompileInputs.cache
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\bin\Debug\net9.0\MatrizGrafo.exe
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\bin\Debug\net9.0\MatrizGrafo.deps.json
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\bin\Debug\net9.0\MatrizGrafo.runtimeconfig.json
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\bin\Debug\net9.0\MatrizGrafo.dll
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\bin\Debug\net9.0\MatrizGrafo.pdb
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.dll
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\refint\MatrizGrafo.dll
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.pdb
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.genruntimeconfig.cache
+C:\Users\Laércio Antônio\Downloads\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\ref\MatrizGrafo.dll
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\bin\Debug\net9.0\MatrizGrafo.exe
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\bin\Debug\net9.0\MatrizGrafo.deps.json
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\bin\Debug\net9.0\MatrizGrafo.runtimeconfig.json
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\bin\Debug\net9.0\MatrizGrafo.dll
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\bin\Debug\net9.0\MatrizGrafo.pdb
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.AssemblyInfoInputs.cache
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.AssemblyInfo.cs
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.csproj.CoreCompileInputs.cache
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.dll
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\refint\MatrizGrafo.dll
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.pdb
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\MatrizGrafo.genruntimeconfig.cache
+D:\Csharp\MatrizGrafoAdjacenciaAtividade-main\obj\Debug\net9.0\ref\MatrizGrafo.dll
